@@ -13,9 +13,9 @@ a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;background:rgba(250,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
-.brand{font-weight:800;letter-spacing:.02em;color:var(--ink)}
-.nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:800;letter-spacing:.02em;color:var(--ink);white-space:nowrap}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem;justify-content:flex-end}
 .nav nav a{color:var(--ink2)}
 .hero{padding:72px 0 44px}
 .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:0 0 14px}
@@ -50,7 +50,9 @@ figcaption{color:var(--muted);font-size:.9rem;padding:10px 4px 2px}
 .sample p{margin-bottom:0}
 footer{padding:44px 0 64px;border-top:1px solid var(--line);color:var(--muted)}
 .contact{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-@media(max-width:820px){.proof{grid-template-columns:repeat(2,1fr)}.grid,.cols{grid-template-columns:1fr}.shots{grid-template-columns:1fr}figure img{height:auto;max-height:520px}.hero{padding-top:48px}.nav{align-items:flex-start;flex-direction:column;gap:8px}}
+.score{font-weight:800;color:var(--teal)}
+@media(max-width:820px){.proof{grid-template-columns:repeat(2,1fr)}.grid,.cols{grid-template-columns:1fr}.shots{grid-template-columns:1fr}figure img{height:auto;max-height:520px}.hero{padding-top:48px}.nav{align-items:flex-start;flex-direction:column;gap:8px;padding-top:12px;padding-bottom:12px}.nav nav{gap:6px 13px;font-size:.88rem;justify-content:flex-start}}
+@media(max-width:420px){.wrap{padding:0 18px}.nav nav{gap:6px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -167,6 +169,20 @@ footer{padding:44px 0 64px;border-top:1px solid var(--line);color:var(--muted)}
 <figure><img src="assets/algo-perp.jpg" alt="Anonymised perpetual long position result"><figcaption>Anonymised perpetual long result. Entry and outcome shown, account details removed.</figcaption></figure>
 <figure><img src="assets/usdchf-plan.jpg" alt="USD CHF chart with sell limit, stop loss and take profit levels"><figcaption>USD CHF sell limit plan with stop loss and take profit defined in advance.</figcaption></figure>
 </div>
+
+<h3 style="margin:42px 0 10px;font-size:1.45rem">Central bank projection record, scored honestly</h3>
+<p class="sub">Before major meetings I write a projection brief using a five track method: the last five decisions and projection rounds, what data moved the bank each time, the bank preferred gauges, market pricing, and a plain call with numbers that would prove it wrong. After the meeting, every line is scored right, close, or wrong. Wins and misses both stay on the record.</p>
+<div class="grid">
+<article class="card"><span class="status">Scored projection, 9 Dec 2026</span><h3>RBNZ OCR projection</h3>
+<p><span class="score">Right:</span> hike to 3.00%, unanimous. Q1 2027 track printed 3.06 against a 3.10 call. Q2 2027 printed 3.23, dead centre of the 3.20 to 3.25 call.</p>
+<p><span class="score">Missed:</span> Q4 2027 printed 3.42 against a 3.25 to 3.30 call, too low. Peak track 3.50 against a 3.40 cap, missed high. The conditional New Zealand dollar call was noted in the brief.</p>
+<div class="links"><a href="files/sample-projection-rbnz-2026-12-09.md">Read the RBNZ projection brief</a></div></article>
+
+<article class="card"><span class="status">Scored projection, 9 Dec 2026</span><h3>Fed projection and dot plot</h3>
+<p><span class="score">Score: 9 right, 4 close, 6 wrong.</span> Decision right: hike to 4.00% to 4.25%. End 2026 and end 2027 dots right.</p>
+<p><span class="score">Missed:</span> longer run rate and the 2028 path. The brief scored itself line by line after the meeting, including where the market was closer than the call.</p>
+<div class="links"><a href="files/sample-projection-fed-2026-12-09.md">Read the Fed projection brief</a></div></article>
+</div>
 </section>
 
 <section id="writing">
@@ -176,6 +192,8 @@ footer{padding:44px 0 64px;border-top:1px solid var(--line);color:var(--muted)}
 <article class="card sample"><div><h3>Macro FX brief</h3><p>Sample. Central bank tone, risk tone and carry framing.</p></div><a href="files/sample-macro-fx-brief.md">Read</a></article>
 <article class="card sample"><div><h3>DeFi protocol teardown</h3><p>Sample. Aave mechanics, risks and plain English verdict.</p></div><a href="files/sample-defi-teardown.md">Read</a></article>
 <article class="card sample"><div><h3>Glossary definition</h3><p>Sample. Funding rate explained for a new trader.</p></div><a href="files/sample-glossary-funding-rate.md">Read</a></article>
+<article class="card sample"><div><h3>RBNZ OCR projection brief</h3><p>Scored record. Decision and near track right, far track missed high.</p></div><a href="files/sample-projection-rbnz-2026-12-09.md">Read</a></article>
+<article class="card sample"><div><h3>Fed projection brief</h3><p>Scored record. 9 right, 4 close, 6 wrong, misses kept in.</p></div><a href="files/sample-projection-fed-2026-12-09.md">Read</a></article>
 <article class="card sample"><div><h3>Profiles</h3><p>LinkedIn, GitHub and X carry the public trail.</p></div><div class="links"><a href="https://www.linkedin.com/in/goodluckigweze/">LinkedIn</a><a href="https://github.com/Goodluckigweze">GitHub</a><a href="https://x.com/NemeremIgweze">X</a></div></article>
 </div>
 </section>
